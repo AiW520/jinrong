@@ -1,0 +1,1 @@
+"""MARKET RADAR backend application."""
